@@ -1,4 +1,4 @@
-{% set version = '0.3' %}
+{% set version = "0.4.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/thief_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/thief/thief_{{ version }}.tar.gz
-  sha256: d865f3e81ec780d4c4af18bb529eccb11ed6c8859fd15d5f78e096a7e39cd58b
+  sha256: 4c3dc15a5e5a0f9761dc63299094eed6712fb3bb40ec5d2a8c9b32b205788b82
 
 build:
-  number: 3
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
@@ -41,8 +41,7 @@ test:
 about:
   home: http://pkg.robjhyndman.com/thief, https://github.com/robjhyndman/thief
   license: GPL-3.0-only
-  summary: Methods and tools for generating forecasts at different temporal frequencies using
-    a hierarchical time series approach.
+  summary: Methods and tools for generating forecasts at different temporal frequencies using a hierarchical time series approach.
   license_family: GPL3
   license_file:
     - '{{ environ["PREFIX"] }}/lib/R/share/licenses/GPL-3'
