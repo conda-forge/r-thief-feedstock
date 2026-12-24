@@ -3,7 +3,7 @@
 
 package:
   name: r-thief
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4c3dc15a5e5a0f9761dc63299094eed6712fb3bb40ec5d2a8c9b32b205788b82
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
